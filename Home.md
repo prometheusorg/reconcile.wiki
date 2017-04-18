@@ -4,5 +4,4 @@ Welcome to the reconcile wiki!
 
   * [Comparison of CalDAV and CardDAV implementations]
 
-### Links
 [Comparison of CalDAV and CardDAV implementations]: https://en.wikipedia.org/wiki/Comparison_of_CalDAV_and_CardDAV_implementations
