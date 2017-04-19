@@ -5,16 +5,24 @@ Welcome to the reconcile wiki!
   * [Comparison of CalDAV and CardDAV implementations]
 
 #### Calendar and Contacts Server
+  * Python
   * Apache 2.0 License
   * https://www.calendarserver.org/
   * https://github.com/apple/ccs-calendarserver.git
   * sudo aptitude install calendarserver
 
 #### Problems
+  * made by Apple
   * Ubuntu/Debian package calendarserver (7.0+dfsg-2 and others) is broken since december 2016
   * compilation on Ubuntu 16.04 LTS fails for now
 
 #### Debework
+  * Java
+  * Apache 2.0 License
+  * https://www.apereo.org/projects/bedework
+  * LOTS of [features](https://www.apereo.org/projects/bedework/bedework-features)
+    * CalDAV scheduling (IETF draft)
+    * lots of clients
 
 Bedework is the most complex of the open source calendar servers; it not only provides the calendar event subscription and synchronization service, but it also implements a slick Web front-end end usable as a calendaring client in its own right. Bedework feeds can integrate server-provided RSS content as well, which could make it a good choice for a unified public portal.
 
