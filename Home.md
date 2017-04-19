@@ -22,7 +22,10 @@ Welcome to the reconcile wiki!
   * https://www.apereo.org/projects/bedework
   * LOTS of [features](https://www.apereo.org/projects/bedework/bedework-features)
     * CalDAV scheduling (IETF draft)
+    * *VPOLL* = *doodling*
     * lots of clients
+  
+[47 mn video by one of the main developers](https://www.youtube.com/watch?time_continue=38&v=nYZoufGfV6c)
 
 Bedework is the most complex of the open source calendar servers; it not only provides the calendar event subscription and synchronization service, but it also implements a slick Web front-end end usable as a calendaring client in its own right. Bedework feeds can integrate server-provided RSS content as well, which could make it a good choice for a unified public portal.
 
