@@ -20,10 +20,12 @@ Welcome to the reconcile wiki!
   * Java
   * Apache 2.0 License
   * https://www.apereo.org/projects/bedework
+  * version 3.10 on VCS
+  * version 4 is already developed on GitHub: https://github.com/Bedework
   * LOTS of [features](https://www.apereo.org/projects/bedework/bedework-features)
     * CalDAV scheduling (IETF draft)
     * *VPOLL* = *doodling*
-    * "Bedework Sometime": scheduling assistant
+    * "Bedework Sometime": scheduling assistant https://github.com/Bedework/bw-sometime
     * lots of clients
   
 [47 mn video by one of the main developers](https://www.youtube.com/watch?time_continue=38&v=nYZoufGfV6c)
