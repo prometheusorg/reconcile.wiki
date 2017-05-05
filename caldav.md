@@ -126,7 +126,7 @@ The following is an example of the "VJOURNAL" calendar component:
     Is looking into a loaner car. 654-2323 (tel).
     END:VJOURNAL
 
-###<a name="vfreebusy"></a>VFREEBUSY
+### <a name="vfreebusy"></a>VFREEBUSY
 
 Provide a grouping of component properties that describe either a request for free/busy time, describe a response to a request for free/busy time or describe a published set of busy time.
 
@@ -201,7 +201,7 @@ The following is an example of a "VFREEBUSY" calendar component used to **publis
     URL:http://www.host.com/calendar/busytime/jsmith.ifb
     END:VFREEBUSY
 
-###<a name="datetime"></a>Date and Time Component Properties
+### <a name="datetime"></a>Date and Time Component Properties
 
 #### <a name="transp"></a>Time Transparency: TRANSP
 ----------------------------------------------------
