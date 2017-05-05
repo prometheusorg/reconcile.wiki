@@ -4,8 +4,8 @@ In the CalDAV data model, every iCalendar VEVENT, VJOURNAL, VTODO and VFREEBUSY 
 
 ## Index
 1. [Components](#components)
-    * [VEVENT](#vevent")
-    * [VTODO](#vtodo")
+    * [VEVENT](#vevent)
+    * [VTODO](#vtodo)
     * [VJOURNAL](#vjournal)
     * [VFREEBUSY](#vfreebusy)
 2. [Date and Time Component Properties](#datetime)
@@ -94,7 +94,7 @@ The following is an example of a "VTODO" calendar component:
     STATUS:NEEDS-ACTION
     END:VTODO
 
-###<a name="vjournal"></a>VJOURNAL
+### <a name="vjournal"></a>VJOURNAL
 
 Provide a grouping of component properties that describe a journal entry.
 
