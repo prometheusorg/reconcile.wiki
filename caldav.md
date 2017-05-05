@@ -1,5 +1,5 @@
 # CalDAV
-In the CalDAV data model, every iCalendar VEVENT, VJOURNAL, VTODO and VFREEBUSY component is stored as an individual HTTP/WebDAV resource.[1](#fn1)
+In the CalDAV data model, every iCalendar VEVENT, VJOURNAL, VTODO and VFREEBUSY component is stored as an individual HTTP/WebDAV resource.[1](#1)
 
 
 ## Index
@@ -16,7 +16,7 @@ In the CalDAV data model, every iCalendar VEVENT, VJOURNAL, VTODO and VFREEBUSY 
 
 ### <a name="vevent"></a>VEVENT
 
-Provide a grouping of component properties that describe an event.[2]
+Provide a grouping of component properties that describe an event.[2](#2)
 
 #### Description
 
@@ -262,6 +262,6 @@ The following are some examples of this property:
 
     FREEBUSY;FBTYPE=FREE:19970308T160000Z/PT3H,19970308T200000Z/PT1H, 19970308T230000Z/19970309T000000Z
 
-
-[1]: [Calendaring Extensions to WebDAV CalDAV](http://greenbytes.de/tech/webdav/draft-dusseault-caldav-05.html)
-[2]: [Event Component](http://www.kanzaki.com/docs/ical/vevent.html)
+## Footnotes
+* <a name="1"></a>[1]: [Calendaring Extensions to WebDAV CalDAV](http://greenbytes.de/tech/webdav/draft-dusseault-caldav-05.html)
+* <a name="2"></a>[2]: [Event Component](http://www.kanzaki.com/docs/ical/vevent.html)
