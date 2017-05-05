@@ -204,7 +204,6 @@ The following is an example of a "VFREEBUSY" calendar component used to **publis
 ### <a name="datetime"></a>Date and Time Component Properties
 
 #### <a name="transp"></a>Time Transparency: TRANSP
-----------------------------------------------------
 
 This property defines whether an event is transparent or not to busy time searches.
 
