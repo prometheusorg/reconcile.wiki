@@ -12,7 +12,7 @@ In the CalDAV data model, every iCalendar VEVENT, VJOURNAL, VTODO and VFREEBUSY 
 3. [Time Transparency: TRANSP](#transp)
 4. [Free/Busy Time: FREEBUSY](#freebusy)
 
-##<a name="components"></a>Components
+## <a name="components"></a>Components
 
 ### <a name="vevent"></a>VEVENT
 
