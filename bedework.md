@@ -6,7 +6,7 @@ Bedework requires Java Dev Kit 7 but JDK 8 seems to work fine too.
 First console
 
     wget http://dev.bedework.org/downloads/3.10.4/quickstart-3.10.4.zip
-    sudo apt-get install default-jdk unzip
+    sudo apt-get install --yes default-jdk unzip
     unzip quickstart-3.10.4.zip
     cd quickstart-3.10.4
     export JAVA_HOME=$(readlink -f /usr/bin/java | sed "s:bin/java::")
