@@ -2,3 +2,5 @@
 /etc/ssh/sshd_config
 -PermitRootLogin yes
 +PermitRootLogin no
+
+systemctl restart sshd
