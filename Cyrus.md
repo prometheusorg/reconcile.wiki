@@ -3,4 +3,29 @@
  
 
 ## Docker
-* Ansible role for Docker management https://github.com/arc-ts/ansible-role-docker 
+* Ansible role for Docker management https://github.com/arc-ts/ansible-role-docker
+
+This basic Docker image forked from Linagora will do for initial testing:
+
+https://github.com/prometheusorg/cyrus-docker
+    cyrus with 'cyrus' as a password, admin account
+    bob with 'bob' as a password
+    alice with 'alice' as a password
+
+Usage:
+
+    # build container directly from git repository
+    docker build -t cyrus:1.0 https://github.com/prometheusorg/cyrus-docker.git
+    # run container
+    docker run -d cyrus:1.0
+    # list running containers
+    docker ps
+    # enter the container "name_of_container" by executing a bash
+    docker exec -it name_of_container bash
+
+
+## Cyrus documentation
+This page has the basics about how to install, configure and run Cyrus. It relies heavily on Debian & Debian packages:
+
+https://cyrusimap.org/imap/developer/basicserver.html
+
