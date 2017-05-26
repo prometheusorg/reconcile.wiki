@@ -32,3 +32,9 @@ This page has the basics about how to install, configure and run Cyrus. It relie
 
 https://cyrusimap.org/imap/developer/basicserver.html
 
+## install cyrus imapd with caldav & carddav on Debian 9 Stretch
+
+    sudo apt-get update
+    sudo apt-get upgrade -y
+    sudo apt-get install cyrus-imapd cyrus-caldav
+
