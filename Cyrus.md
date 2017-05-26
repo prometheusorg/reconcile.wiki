@@ -22,6 +22,8 @@ Usage:
     docker ps
     # enter the container "name_of_container" by executing a bash
     docker exec -it name_of_container bash
+    # check that cyrus is running
+    service cyrus-imapd status
 
 
 ## Cyrus documentation
