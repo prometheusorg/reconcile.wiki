@@ -16,7 +16,7 @@ https://github.com/prometheusorg/cyrus-docker
 Usage:
 
     # build container directly from git repository
-    docker build -t cyrus:1.0 https://github.com/prometheusorg/cyrus-docker.git
+    docker build -t cyrus:1.0 https://github.com/quynhn/cyrus-docker.git
     # run container
     docker run -d cyrus:1.0
     # list running containers
