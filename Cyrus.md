@@ -33,7 +33,8 @@ This page has the basics about how to install, configure and run Cyrus. It relie
 https://cyrusimap.org/imap/developer/basicserver.html
 
 ## install cyrus imapd with caldav & carddav on Debian 9 Stretch
-
+Following https://cyrusimap.org/imap/developer/basicserver.html but with Debian packages
+### 1 + 2
     sudo apt-get update
     sudo apt-get upgrade -y
     sudo apt-get install cyrus-imapd cyrus-caldav -y
@@ -50,3 +51,15 @@ https://cyrusimap.org/imap/developer/basicserver.html
     │                     <Yes>                        <No> 
 
 I chose Yes for the tests.
+
+### 3 Setup the cyrus:mail user and group
+Done by packages.
+
+    ~$ getent group mail
+    mail:x:8:
+
+    ~$ getent passwd cyrus
+    cyrus:x:111:8:Cyrus Mailsystem User,,,:/var/spool/cyrus:/bin/sh
+    # doc has a slightly different ouptu:
+    # cyrus:x:999:8:Cyrus IMAP Server:/var/lib/imap:/bin/bash
+
