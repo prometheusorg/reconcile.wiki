@@ -36,5 +36,17 @@ https://cyrusimap.org/imap/developer/basicserver.html
 
     sudo apt-get update
     sudo apt-get upgrade -y
-    sudo apt-get install cyrus-imapd cyrus-caldav
+    sudo apt-get install cyrus-imapd cyrus-caldav -y
 
+    │ The Cyrus mail and news spools, as well as users' sieve scripts, can be      │ 
+    │ removed when the package is purged.                                          │ 
+    │                                                                              │ 
+    │ This question only applies to the default spools and sieve script            │ 
+    │ directories in /var.  If you modified their location in imapd.conf, the new  │ 
+    │ locations will not be removed; just the old ones in /var.                    │ 
+    │                                                                              │ 
+    │ Remove the mail and news spools?                                             │ 
+    │                                                                              │ 
+    │                     <Yes>                        <No> 
+
+I chose Yes for the tests.
