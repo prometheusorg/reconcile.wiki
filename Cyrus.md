@@ -1,5 +1,6 @@
 ## Debian Stretch packages
  * cyrus-imapd (2.5.10-3)
+ * cyrus-caldav (2.5.10-3) 
  
 
 ## Docker
