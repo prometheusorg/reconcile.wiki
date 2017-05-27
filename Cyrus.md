@@ -58,10 +58,12 @@ I chose Yes for the tests.
 ### 3. Setup the cyrus:mail user and group
 
 Already done by packages.
+
     ```
     ~$ getent group mail
     mail:x:8:
     ```
+
     ```
     ~$ getent passwd cyrus
     cyrus:x:111:8:Cyrus Mailsystem User,,,:/var/spool/cyrus:/bin/sh
