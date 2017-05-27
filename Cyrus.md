@@ -88,6 +88,12 @@ Already done by packages.
     ```
     /etc/init.d/saslauthd start
     ```
+    echo 'secret' | saslpasswd2 -p -c imapuser
+    testsaslauthd -u imapuser -p secret
+    0: OK "Success."
 
+### 5. Setup mail delivery from your MTA
+
+    sudo apt-get install -y sendmail
 
 
