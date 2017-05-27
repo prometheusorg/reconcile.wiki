@@ -111,3 +111,9 @@ Next, we run a script that takes the /etc/mail/sendmail.mc file and and prepares
     sudo sendmailconfig
 
 Last step is already done by Debian packages: "One last thing we need to do for LMTP to work with Sendmail is to create a folder that will contain the UNIX socket used by Sendmail and Cyrus to deliver/receive emails"
+
+    sudo ls -alh /var/run/cyrus
+    total 0
+    drwxr-xr-x  3 cyrus mail  60 mai   26 23:44 .
+    drwxr-xr-x 23 root  root 880 mai   27 23:12 ..
+    drwxr-x---  2 cyrus mail  40 mai   26 23:44 socket
