@@ -37,7 +37,7 @@ https://cyrusimap.org/imap/developer/basicserver.html
 * Cyrus Debian mailing list: http://lists.alioth.debian.org/cgi-bin/mailman/listinfo/pkg-cyrus-imapd-debian-devel
 * Cyrus Debian mailing list archive: http://lists.alioth.debian.org/pipermail/pkg-cyrus-imapd-debian-devel/
 
-### 1 + 2 Install packages
+### 1. + 2. Install packages
     sudo apt-get update
     sudo apt-get upgrade -y
     sudo apt-get install cyrus-imapd cyrus-caldav -y
@@ -55,7 +55,7 @@ https://cyrusimap.org/imap/developer/basicserver.html
 
 I chose Yes for the tests.
 
-### 3 Setup the cyrus:mail user and group
+### 3. Setup the cyrus:mail user and group
 
 Already done by packages.
 
@@ -66,4 +66,12 @@ Already done by packages.
     cyrus:x:111:8:Cyrus Mailsystem User,,,:/var/spool/cyrus:/bin/sh
     # documentation has a slightly different ouptut:
     # cyrus:x:999:8:Cyrus IMAP Server:/var/lib/imap:/bin/bash
+
+### 4. Setting up authentication with SASL
+
+*Create a saslauth group and add the cyrus user to the group, so Cyrus can access SASL. (on Debian, this group is called ‘sasl’: adjust the following commands to suit.) : done by Debian:
+
+     ~$ groups cyrus
+     cyrus : mail sasl
+
 
