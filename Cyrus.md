@@ -71,8 +71,8 @@ Already done by packages.
 
 * Create a saslauth group and add the cyrus user to the group, so Cyrus can access SASL. (on Debian, this group is called ‘sasl’: adjust the following commands to suit.) : done by Debian:
 
-     ~$ groups cyrus
-     cyrus : mail sasl
+    ~$ groups cyrus
+    cyrus : mail sasl
 
 
 * Change the default SASL configuration in /etc/default/saslauthd.
