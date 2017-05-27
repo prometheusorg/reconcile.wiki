@@ -40,7 +40,7 @@ https://cyrusimap.org/imap/developer/basicserver.html
 ### 1. + 2. Install packages
     sudo apt-get update
     sudo apt-get upgrade -y
-    sudo apt-get install cyrus-imapd cyrus-caldav -y
+    sudo apt-get install cyrus-imapd cyrus-caldav sasl2-bin -y
 
     │ The Cyrus mail and news spools, as well as users' sieve scripts, can be      │ 
     │ removed when the package is purged.                                          │ 
