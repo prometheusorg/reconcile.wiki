@@ -75,3 +75,15 @@ Already done by packages.
      cyrus : mail sasl
 
 
+* Change the default SASL configuration in /etc/default/saslauthd.
+
+  * Make sure that the START option is set to yes (START=yes) and
+  * Set the``MECHANISMS`` option to sasldb (MECHANISMS="sasldb").
+
+* Start the SASL auth daemon:
+
+    /etc/init.d/saslauthd start
+
+
+
+
