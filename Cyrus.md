@@ -1,7 +1,7 @@
 ## Debian Stretch packages
  * cyrus-imapd (2.5.10-3)
- * cyrus-caldav (2.5.10-3) 
- 
+ * cyrus-caldav (2.5.10-3)
+ * sasl2-bin (2.1.27~101-g0780600+dfsg-3) Cyrus SASL - administration programs for SASL users database
 
 ## Docker
 * Ansible role for Docker management https://github.com/arc-ts/ansible-role-docker
