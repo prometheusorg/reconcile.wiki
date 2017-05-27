@@ -58,22 +58,24 @@ I chose Yes for the tests.
 ### 3. Setup the cyrus:mail user and group
 
 Already done by packages.
-
+    ```
     ~$ getent group mail
     mail:x:8:
-
+    ```
+    ```
     ~$ getent passwd cyrus
     cyrus:x:111:8:Cyrus Mailsystem User,,,:/var/spool/cyrus:/bin/sh
     # documentation has a slightly different ouptut:
     # cyrus:x:999:8:Cyrus IMAP Server:/var/lib/imap:/bin/bash
+    ```
 
 ### 4. Setting up authentication with SASL
 
 * Create a saslauth group and add the cyrus user to the group, so Cyrus can access SASL. (on Debian, this group is called ‘sasl’: adjust the following commands to suit.) : done by Debian:
-
+    ```
     ~$ groups cyrus
     cyrus : mail sasl
-
+    ```
 
 * Change the default SASL configuration in /etc/default/saslauthd.
 
@@ -81,9 +83,9 @@ Already done by packages.
   * Set the``MECHANISMS`` option to sasldb (MECHANISMS="sasldb").
 
 * Start the SASL auth daemon:
-
+    ```
     /etc/init.d/saslauthd start
-
+    ```
 
 
 
