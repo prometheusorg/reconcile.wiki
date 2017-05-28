@@ -126,9 +126,9 @@ Last step is already done by Debian packages: "One last thing we need to do for 
 
 imap is not in the list (imap2 & imaps are), i didn't add anyting
 
-### 7.
+### 7 Configuring cyrus
 
-### Create directory structure
+#### Create directory structure
 
 Before you launch Cyrus for the first time, create the Cyrus directory structure: (DO NOT use mkimap which is nowhere to be found on Debian, instead user makedirs)
 
