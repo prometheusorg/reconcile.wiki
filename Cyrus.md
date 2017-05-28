@@ -2,6 +2,7 @@
  * cyrus-imapd (2.5.10-3)
  * cyrus-caldav (2.5.10-3)
  * sasl2-bin (2.1.27~101-g0780600+dfsg-3) Cyrus SASL - administration programs for SASL users database
+ * cyrus-clients (2.5.10-3) Cyrus mail system - test clients This package contains client tools to test the Cyrus IMAPd suite. It contains the mupdatetest, sivtest, smtptest, lmtptest, imtest and pop3test tools which can be used to interactively talk to a mupdate, Sieve, SMTP, LMTP, IMAP or POP3 server. The clients are fully SASL-enabled for authentication. 
 
 ## Docker
 * Ansible role for Docker management https://github.com/arc-ts/ansible-role-docker
@@ -40,7 +41,7 @@ https://cyrusimap.org/imap/developer/basicserver.html
 ### 1. + 2. Install packages
     sudo apt-get update
     sudo apt-get upgrade -y
-    sudo apt-get install cyrus-imapd cyrus-caldav sasl2-bin -y
+    sudo apt-get install cyrus-imapd cyrus-caldav sasl2-bin cyrus-clients -y
 
     │ The Cyrus mail and news spools, as well as users' sieve scripts, can be      │ 
     │ removed when the package is purged.                                          │ 
@@ -117,3 +118,11 @@ Last step is already done by Debian packages: "One last thing we need to do for 
     drwxr-xr-x  3 cyrus mail  60 mai   26 23:44 .
     drwxr-xr-x 23 root  root 880 mai   27 23:12 ..
     drwxr-x---  2 cyrus mail  40 mai   26 23:44 socket
+
+### 6. Protocol ports
+
+    cat /etc/services
+
+imap is not in the list (imap2 & imaps are), i didn't add anyting
+
+### 7. 
