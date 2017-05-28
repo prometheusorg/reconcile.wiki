@@ -2,7 +2,8 @@
  * cyrus-imapd (2.5.10-3)
  * cyrus-caldav (2.5.10-3)
  * sasl2-bin (2.1.27~101-g0780600+dfsg-3) Cyrus SASL - administration programs for SASL users database
- * cyrus-clients (2.5.10-3) Cyrus mail system - test clients This package contains client tools to test the Cyrus IMAPd suite. It contains the mupdatetest, sivtest, smtptest, lmtptest, imtest and pop3test tools which can be used to interactively talk to a mupdate, Sieve, SMTP, LMTP, IMAP or POP3 server. The clients are fully SASL-enabled for authentication. 
+ * cyrus-clients (2.5.10-3) Cyrus mail system - test clients This package contains client tools to test the Cyrus IMAPd suite. It contains the mupdatetest, sivtest, smtptest, lmtptest, imtest and pop3test tools which can be used to interactively talk to a mupdate, Sieve, SMTP, LMTP, IMAP or POP3 server. The clients are fully SASL-enabled for authentication
+ * cyrus-admin This package provides the administrative tools for the Cyrus IMAPd suite. It contains the cyradm tool which can be used to administer both local and remote Cyrus mail systems. It also contains sieveshell and its deprecated cousin installsieve, which can be used to manage sieve scripts
 
 ## Docker
 * Ansible role for Docker management https://github.com/arc-ts/ansible-role-docker
