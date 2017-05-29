@@ -9,6 +9,12 @@ Add user to sasl
     # give new user sasl access to imap/caldav/carddav server
     echo 'mypassword' | sudo saslpasswd2 -p -c example
 
+Check if user was added to sasl
+
+    ~$ sudo sasldblistusers2 | grep example
+    example@cal: userPassword
+
+
 Connect to default calendar with Thunderbird/Lightning for user 'alice' with password 'password'
 
     http://alice:password@cal.webmedecin.net:8008/dav/calendars/user/alice/Default/
