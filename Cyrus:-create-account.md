@@ -17,5 +17,9 @@ Check if user was added to sasl
 
 Connect to default calendar with Thunderbird/Lightning for user 'alice' with password 'password'
 
+    # directly on port 8008
     http://alice:password@cal.webmedecin.net:8008/dav/calendars/user/alice/Default/
+    # using nginx reverse proxy calendar:80 -> cal:8008
+    http://alice:password@calendar.webmedecin.net/dav/calendars/user/alice/Default/
+ 
 
