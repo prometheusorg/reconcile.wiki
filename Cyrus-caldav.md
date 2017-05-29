@@ -14,7 +14,6 @@ or by setting
 
 Current settings /etc/imapd.conf
 
-    ```
     # Create the ‘Default’ calendar if it doesn’t already exist
     caldav_create_default: 1
 
@@ -23,4 +22,3 @@ Current settings /etc/imapd.conf
 
     # Create the ‘Inbox’ and ‘Outbox’ calendars if they don’t already exist
     caldav_create_sched: 1
-    ```
