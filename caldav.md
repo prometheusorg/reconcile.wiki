@@ -201,6 +201,8 @@ The following is an example of a "VFREEBUSY" calendar component used to **publis
     URL:http://www.host.com/calendar/busytime/jsmith.ifb
     END:VFREEBUSY
 
+[calconnect.org document about Freebusy Read URL](https://www.calconnect.org/pubdocs/CD0903%20Freebusy%20Read%20URL.pdf)
+
 ### <a name="datetime"></a>Date and Time Component Properties
 
 #### <a name="transp"></a>Time Transparency: TRANSP
