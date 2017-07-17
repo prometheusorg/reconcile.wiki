@@ -28,6 +28,20 @@ The "DTSTART" property for a "VEVENT" specifies the inclusive start of the event
 with a DATE data type but no "DTEND" property, the events non-inclusive end is the end of the calendar date specified by the "DTSTART" property. For cases where a "VEVENT" calendar component specifies a "DTSTART" property with a DATE-TIME data type but no "DTEND" property, the event ends on the same calendar date and time of day specified by the "DTSTART" property. The "VEVENT" calendar component cannot be nested within another calendar component. However, "VEVENT" calendar components can be related to each other or to a "VTODO" or to a "VJOURNAL" calendar
 component with the "RELATED-TO" property.
 
+[RFC 2445 - Event](https://tools.ietf.org/html/rfc2445#section-4.6.1)
+
+The following are optional, but MUST NOT occur more than once
+
+class / created / description / dtstart / geo / last-mod / location / organizer / priority / dtstamp / seq / status / summary / transp / uid / url / recurid /
+
+Either 'dtend' or 'duration' may appear in a 'eventprop', but 'dtend' and 'duration' MUST NOT occur in the same 'eventprop'
+
+dtend / duration /
+
+The following are optional, and MAY occur more than once
+
+attach / attendee / categories / comment / contact / exdate / exrule / rstatus / related / resources / rdate / rrule / x-prop
+
 #### Examples
 
 The following is an example of the "VEVENT" calendar component used to represent a meeting that will also be opaque to searches for busy time:
