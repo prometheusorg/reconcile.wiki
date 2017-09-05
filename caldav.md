@@ -10,7 +10,7 @@ In the CalDAV data model, every iCalendar VEVENT, VJOURNAL, VTODO and VFREEBUSY 
     * [VFREEBUSY](#vfreebusy)
 2. [Descriptive Component Properties](#descriptive)
     * [Access classification: CLASS](#class)
-    * [Access classification: CLASS](#class)
+    * [Intended venue for the activity: LOCATION](#location)
 3. [Date and Time Component Properties](#datetime)
     * [Time Transparency: TRANSP](#transp)
     * [Free/Busy Time: FREEBUSY](#freebusy)
@@ -159,6 +159,20 @@ Default is PUBLIC
 #### Example
 
 CLASS:PUBLIC
+
+### <a name="location"></a>LOCATION
+
+The property defines the intended venue for the activity defined by a calendar component.
+
+#### Description
+
+Specific venues such as conference or meeting rooms may be explicitly specified using this property. An alternate representation may be specified that is a URI that points to directory information with more structured specification of the location. For example, the alternate representation may specify either an LDAP URI pointing to an LDAP server entry or a CID URI pointing to a MIME body part containing a vCard [RFC 2426] for the location.
+
+#### Example
+
+LOCATION:Conference Room - F123, Bldg. 002
+
+LOCATION;ALTREP="http://xyzcorp.com/conf-rooms/f123.vcf":Conference Room - F123, Bldg. 002
 
 ### <a name="vfreebusy"></a>VFREEBUSY
 
