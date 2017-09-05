@@ -8,7 +8,9 @@ In the CalDAV data model, every iCalendar VEVENT, VJOURNAL, VTODO and VFREEBUSY 
     * [VTODO](#vtodo)
     * [VJOURNAL](#vjournal)
     * [VFREEBUSY](#vfreebusy)
-2. [Date and Time Component Properties](#datetime)
+2. [Descriptive Component Properties](#descriptive)
+    * [Classification: CLASS](#class)
+3. [Date and Time Component Properties](#datetime)
     * [Time Transparency: TRANSP](#transp)
     * [Free/Busy Time: FREEBUSY](#freebusy)
 
@@ -139,6 +141,23 @@ The following is an example of the "VJOURNAL" calendar component:
     3\. Henry Miller (Handsoff Insurance): Car was totaled by tree.
     Is looking into a loaner car. 654-2323 (tel).
     END:VJOURNAL
+
+### <a name="class"></a>CLASS
+
+Defines the access classification for a calendar component.
+
+#### Description
+
+An access classification is only one component of the general security system within a calendar application. It provides a method of capturing the scope of the access the calendar owner intends for information within an individual calendar entry. The access classification of an individual iCalendar component is useful when measured along with the other security components of a calendar system (e.g., calendar user authentication, authorization, access rights, access role, etc.). Hence, the semantics of the individual access classifications cannot be completely defined by this memo alone. Additionally, due to the "blind" nature of most exchange processes using this memo, these access classifications cannot serve as an enforcement statement for a system receiving an iCalendar object. Rather, they provide a method for capturing the intention of the calendar owner for the access to the calendar component.
+
+### Values
+
+classvalue = "PUBLIC" / "PRIVATE" / "CONFIDENTIAL" / iana-token / x-name
+Default is PUBLIC
+
+### Example
+
+CLASS:PUBLIC
 
 ### <a name="vfreebusy"></a>VFREEBUSY
 
