@@ -10,6 +10,7 @@ In the CalDAV data model, every iCalendar VEVENT, VJOURNAL, VTODO and VFREEBUSY 
     * [VFREEBUSY](#vfreebusy)
 2. [Descriptive Component Properties](#descriptive)
     * [Access classification: CLASS](#class)
+    * [Access classification: CLASS](#class)
 3. [Date and Time Component Properties](#datetime)
     * [Time Transparency: TRANSP](#transp)
     * [Free/Busy Time: FREEBUSY](#freebusy)
